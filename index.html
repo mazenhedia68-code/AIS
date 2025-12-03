@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+<header class="main">
+        <p>Welcome To My Web Site</p>
+</header>
+
+    <div class="login">
+
+<header class="head"><h2>Log In Now</h2> </header>
+<label for=""> Email</label>
+<br>
+
+<input type="emai" placeholder="Example@ name">
+<br>
+<br>
+
+<label for="">Password</label>
+<br>
+
+<input type="password">
+<br>
+<br>
+<br>
+
+<button>Log In</button>
+
+    </div>
+    <style>
+        *{
+    background-color: black;
+    
+}
+
+
+
+.main p {
+font-size: 50px;
+font-weight: 600;
+text-align: center;
+    animation-name: color;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+@keyframes color {
+    0%{color: rgb(44, 86, 82); }
+    10%{ color: blue;}
+    20%{ color: antiquewhite;}
+    30%{ color: aquamarine;}
+    40% {color: crimson;}
+    50%{ color: cyan;}
+    60%{ color: darkblue;}
+    70%{ color: darkgray;}
+    80%{ color: grey;}
+    90%{ color: azure;}
+    100%{ color: darkred;}
+}
+
+
+.login {
+    width: 400px;
+    height: 400px;
+    border: 2px solid white;
+    flex-direction: column; /* مهم لو عندك عناصر تحت الهيدر */
+    padding: 10px;
+    animation-name: color-two;
+     animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    margin-left: 550px;
+    margin-top: 100px;
+}
+@keyframes color-two {
+    0%{border-border-color: rgb(44, 86, 82); }
+    10%{border-color: blue;}
+    20%{ border-color: antiquewhite;}
+    30%{ border-color: aquamarine;}
+    40% {border-color: crimson;}
+    50%{ border-color: cyan;}
+    60%{ border-color: darkblue;}
+    70%{ border-color: darkgray;}
+    80%{ border-color: grey;}
+    90%{ border-color: azure;}
+    100%{ border-color: darkred;}
+}
+
+
+.head {
+    color: white;
+    display: flex;           /* أهم خطوة */
+    justify-content: center; /* سنتر أفقي */  
+    height: 80px;           
+}
+
+label{
+    color: white;
+    display: block;
+    font-size: larger;
+    text-align: center;
+}
+input{ 
+    color: white;
+    border-radius: 10px;
+    width: 90%;
+    height: 30px;
+    
+}
+button{
+    border: 2px solid white;padding: 10px;
+    border-radius: 30px;
+    width: 200px;
+    color: white;
+    margin-left:90px ;
+font-size: larger;
+}
+
+    </style>
+    
+</body>
+</html>
